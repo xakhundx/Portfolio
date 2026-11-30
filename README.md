@@ -26,7 +26,7 @@
 ### `01 // OVERVIEW`
 
 Personal showcase, interactive portfolio, and systems dossier for **Ammar Akhund**:
-- **Public Service:** Administrative Assistant / Office Clerk at the **Government of Manitoba** (*Department of Housing, Addictions & Homelessness*) · Nominated for the **2026 New Professionals Network (NPN) Conference — "A Future-Fit Public Service"**.
+- **Public Service:** Administrative Assistant at the **Government of Manitoba** (*Department of Housing, Addictions & Homelessness*) · Nominated for the **2026 New Professionals Network (NPN) Conference — "A Future-Fit Public Service"**.
 - **Academics:** Final-year **Economics (Major) & Statistics (Minor)** undergraduate at the **University of Manitoba (`'27`)**. Active in **UMAI, UMPPC, CSSA, devClub, Hackathon '24 & Game Jam '24**.
 - **Industry & Enterprise:** Nearly 4 years of frontline customer experience and SAP ERP reconciliation at **Loblaw Companies Limited (Real Canadian Superstore)**.
 - **Simulations & Certifications:** **Forage** (*Bank of America Private Bank Job Simulation* Certified ID `47GYdFA26grz6tmao`, *Goldman Sachs* operational risk, *KPMG* data quality auditing); **Headstarter** Software Engineering / AI Fellow.
